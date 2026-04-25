@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio | AI & ML</title>
+    <meta name="description" content="Personal portfolio website of an AI & ML student specializing in C programming and Data Science.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Mobile Menu Toggle -->
+    <div class="mobile-menu-toggle" id="mobile-toggle">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <a href="#home">Port<span>folio</span>.</a>
+        </div>
+        <ul class="sidebar-links">
+            <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> <span>Home</span></a></li>
+            <li><a href="#personal"><i class="fa-solid fa-id-card"></i> <span>Personal</span></a></li>
+            <li><a href="#about"><i class="fa-solid fa-user"></i> <span>About</span></a></li>
+            <li><a href="#education"><i class="fa-solid fa-graduation-cap"></i> <span>Education</span></a></li>
+            <li><a href="#skills"><i class="fa-solid fa-laptop-code"></i> <span>Skills</span></a></li>
+            <li><a href="#achievements"><i class="fa-solid fa-trophy"></i> <span>Achievements</span></a></li>
+            <li><a href="#projects"><i class="fa-solid fa-briefcase"></i> <span>Projects</span></a></li>
+            <li><a href="#hobbies"><i class="fa-solid fa-camera"></i> <span>Hobbies</span></a></li>
+            <li><a href="#languages"><i class="fa-solid fa-language"></i> <span>Languages</span></a></li>
+            <li><a href="#contact"><i class="fa-solid fa-envelope"></i> <span>Contact</span></a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-content">
+                <div class="hero-text reveal">
+                    <h1>Hi, I'm <span class="gradient-text">Vaishnavi Rathi</span></h1>
+                    <p>Passionate about building efficient systems in C, Data Structures, and HTML.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper reveal delay-1">
+                    <div class="glow-effect"></div>
+                    <img src="assets/profile.png" alt="Profile of AI & ML Student" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Personal Section -->
+        <section id="personal" class="personal section">
+            <div class="container">
+                <h2 class="section-title reveal">Personal <span class="gradient-text">Details</span></h2>
+                <div class="personal-grid reveal delay-1">
+                    <div class="personal-card">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                        <h3>Full Name</h3>
+                        <p>Vaishnavi Rathi</p>
+                    </div>
+                    <div class="personal-card">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <h3>Date of Birth</h3>
+                        <p>May 12, 2007</p>
+                    </div>
+                    <div class="personal-card">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <h3>Location</h3>
+                        <p>Ilkal, Bagalkot, Karnataka</p>
+                    </div>
+                    <div class="personal-card">
+                        <i class="fa-solid fa-phone"></i>
+                        <h3>Contact Info</h3>
+                        <p>7829261770<br>vaishnavirathi2007@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title reveal">About <span class="gradient-text">Me</span></h2>
+                <div class="about-content reveal delay-1">
+                    <p>I am a dedicated B.Tech student with a strong foundation in programming and data structures. My journey in tech started with learning C, which gave me a profound understanding of how computers work under the hood. As I progress, I'm continuously expanding my skills in software development and web technologies.</p>
+                    <p>When I'm not coding, I enjoy reading novels, traveling, and drawing.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section">
+            <div class="container">
+                <h2 class="section-title reveal">My <span class="gradient-text">Education</span></h2>
+                <div class="timeline reveal delay-1">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>B.Tech</h3>
+                            <h4>Anurag University</h4>
+                            <span class="timeline-date">Currently 1st Year</span>
+                            <p>Pursuing a Bachelor of Technology degree, developing foundational skills in engineering and computer science.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>12th Grade</h3>
+                            <h4>Alvas Education Foundation</h4>
+                            <span class="timeline-date">Completed</span>
+                            <p>Scored 74.8% in higher secondary education.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>10th Grade</h3>
+                            <h4>Basava Public School</h4>
+                            <span class="timeline-date">Completed</span>
+                            <p>Scored 82% in secondary education.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title reveal">My <span class="gradient-text">Skills</span></h2>
+                <div class="skills-grid">
+                    
+                    <!-- Skill 1: C -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h3>C Programming</h3>
+                        <p>Strong understanding of system-level programming and algorithms.</p>
+                        <div class="skill-level">
+                            <div class="skill-progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 2: Data Structures -->
+                    <div class="skill-card reveal delay-1">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-diagram-project"></i>
+                        </div>
+                        <h3>Data Structures</h3>
+                        <p>Knowledge of arrays, linked lists, trees, and graphs for efficient problem solving.</p>
+                        <div class="skill-level">
+                            <div class="skill-progress" style="width: 80%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 3: HTML -->
+                    <div class="skill-card reveal delay-2">
+                        <div class="skill-icon">
+                            <i class="fa-brands fa-html5"></i>
+                        </div>
+                        <h3>HTML</h3>
+                        <p>Building semantic, accessible, and well-structured web pages.</p>
+                        <div class="skill-level">
+                            <div class="skill-progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements section">
+            <div class="container">
+                <h2 class="section-title reveal">My <span class="gradient-text">Achievements</span></h2>
+                <div class="achievements-grid reveal delay-1">
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fa-solid fa-award"></i></div>
+                        <h3>1st Place - Global Hackathon 2025</h3>
+                        <p>Built an AI-powered accessibility tool for visually impaired users.</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <h3>AWS Certified Machine Learning</h3>
+                        <p>Specialty certification demonstrating expertise in building, training, tuning, and deploying ML models.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title reveal">Featured <span class="gradient-text">Projects</span></h2>
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <div class="project-card reveal">
+                        <div class="project-image">
+                            <img src="assets/profile.png" alt="Portfolio Website" style="background: #1e293b; padding: 2rem; object-fit: contain;">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-small">View Source</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Web Development</span>
+                            <h3>Personal Portfolio Website</h3>
+                            <p>A responsive, modern portfolio website built from scratch using HTML, CSS, and JavaScript. Features a sidebar navigation, dark theme, smooth scrolling, and custom animations.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobbies Section -->
+        <section id="hobbies" class="hobbies section">
+            <div class="container">
+                <h2 class="section-title reveal">My <span class="gradient-text">Hobbies</span></h2>
+                <div class="hobbies-grid reveal delay-1">
+                    <div class="hobby-card">
+                        <i class="fa-solid fa-book-open"></i>
+                        <h3>Reading Novels</h3>
+                    </div>
+                    <div class="hobby-card">
+                        <i class="fa-solid fa-plane"></i>
+                        <h3>Traveling</h3>
+                    </div>
+                    <div class="hobby-card">
+                        <i class="fa-solid fa-pen-nib"></i>
+                        <h3>Drawing</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages Section -->
+        <section id="languages" class="languages section">
+            <div class="container">
+                <h2 class="section-title reveal">Spoken <span class="gradient-text">Languages</span></h2>
+                <div class="languages-grid reveal delay-1">
+                    <div class="language-card">
+                        <h3>English</h3>
+                        <div class="language-level">Fluent</div>
+                    </div>
+                    <div class="language-card">
+                        <h3>Hindi</h3>
+                        <div class="language-level">Fluent</div>
+                    </div>
+                    <div class="language-card">
+                        <h3>Kannada</h3>
+                        <div class="language-level">Proficient</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title reveal">Get In <span class="gradient-text">Touch</span></h2>
+                <div class="contact-wrapper reveal delay-1">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Hello! I'd like to talk about..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container footer-content">
+                <div class="logo">Port<span>folio</span>.</div>
+                <p>&copy; 2026 Vaishnavi Rathi. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
